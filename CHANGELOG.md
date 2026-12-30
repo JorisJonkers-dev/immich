@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.3](https://github.com/JorisJonkers-dev/immich/compare/v1.2.2...v1.2.3) (2026-12-30)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#39](https://github.com/JorisJonkers-dev/immich/issues/39)) ([d56377f](https://github.com/JorisJonkers-dev/immich/commit/d56377fb513a1994b2340d37f1fc8fd8233c192f))
+
 ## [1.2.2](https://github.com/JorisJonkers-dev/immich/compare/v1.2.1...v1.2.2) (2026-11-12)
 
 
